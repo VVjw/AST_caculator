@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/AST.dir/src/ExprAST.cpp.o CMakeFiles/AST.dir/src/Lexer.cpp.o CMakeFiles/AST.dir/src/Parser.cpp.o CMakeFiles/AST.dir/src/main.cpp.o -o AST
